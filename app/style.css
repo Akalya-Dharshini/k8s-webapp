@@ -1,0 +1,67 @@
+body {
+  background-color: #0f172a;
+  color: #e5e7eb;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Hero */
+.hero {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #1e293b, #020617);
+}
+
+.hero h1 {
+  font-weight: 700;
+}
+
+.subtitle {
+  color: #cbd5f5;
+}
+
+/* Feature Cards */
+.feature-card {
+  background-color: #020617;
+  border-radius: 14px;
+  padding: 30px;
+  text-align: center;
+  height: 100%;
+  border: 1px solid #1e293b;
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+}
+
+.feature-card h5 {
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.icon {
+  font-size: 36px;
+  color: #38bdf8;
+}
+
+/* Info */
+.info ul {
+  margin-top: 15px;
+  line-height: 1.8;
+}
+
+/* Footer */
+.footer {
+  background-color: #020617;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+.feature-card h5 {
+  color: #f0f9ff; /* light heading */
+}
+
+.feature-card p {
+  color: #cbd5f5; /* lighter subtitle text */
+}
